@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dokonalý trik"
+  short_description: "Náhledovka RECENZE KARET podle uložených vzorů"
+  default_prompt: "Použij $dokonaly-trik a z přiložené fotky vytvoř náhledovku podle uložených vzorů."
